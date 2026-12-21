@@ -2,7 +2,7 @@
 
 ### Websites & Android Apps by Azhar Mahtab
 
-Welcome to my showcase. Here you can see selected projects I have designed and developed.
+Selected projects I have designed and developed.
 
 ---
 
@@ -26,8 +26,6 @@ A complete school website with a custom WordPress theme and core plugin, built f
 - 📢 **Notices, Teachers & Gallery** — announcements, teacher profiles and photo gallery
 - 📱 **Mobile Responsive** — works beautifully on phones, tablets and desktops
 
-> 🔒 **Source code is private.** This project is available for clients on order — please contact me if you would like a website like this for your school or business.
-
 ---
 
 ## 📱 Android Apps
@@ -37,7 +35,3 @@ Android app projects are coming soon:
 - 🚧 **App Project 1** — in development
 - 🚧 **App Project 2** — planned
 - 🚧 **App Project 3** — planned
-
----
-
-⭐ *Interested in a website or Android app? Get in touch through my GitHub profile.*
