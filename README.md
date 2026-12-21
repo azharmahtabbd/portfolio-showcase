@@ -10,11 +10,25 @@ Selected projects I have designed and developed.
 
 A complete school website with a custom WordPress theme and core plugin, built for a kindergarten — covering admissions, student services and day-to-day school management.
 
-![Islamic Kindergarten Website — Homepage](al-hashem-home.webp)
+### Homepage
 
-![Islamic Kindergarten Website — Classroom](al-hashem-classroom.webp)
+![Homepage](01-homepage.jpg)
 
-![Islamic Kindergarten Website — Campus](al-hashem-campus.webp)
+### Student Services
+
+![Student Services](02-student-services.jpg)
+
+### Student ID Card with QR Verification
+
+![Student ID Card with QR Verification](03-student-id-card-qr.jpg)
+
+### Teachers
+
+![Teachers](04-teachers.jpg)
+
+### Online Admission
+
+![Online Admission](05-online-admission.jpg)
 
 ### ✨ Features
 
