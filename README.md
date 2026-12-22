@@ -1,14 +1,16 @@
-# 🌟 My Work
+# My Work Showcase
 
-### Websites & Android Apps by Azhar Mahtab
-
-Selected projects I have designed and developed.
+### Websites by Azhar Mahtab
 
 ---
 
-## 🏫 1. Islamic Kindergarten Website (WordPress)
+## 🌐 Websites
 
-A complete school website with a custom WordPress theme and core plugin, built for a kindergarten — covering admissions, student services and day-to-day school management.
+### 🕌 Islamic Kindergarten Website
+
+A complete school website with a custom WordPress theme and core plugin, built for a kindergarten — featuring online admission, student ID cards with QR verification, fees/results/attendance, and a full admin panel.
+
+**Tech:** WordPress (custom theme + plugin), PHP, MySQL
 
 ### Homepage
 
@@ -39,13 +41,3 @@ A complete school website with a custom WordPress theme and core plugin, built f
 - 🛠️ **Admin Panel** — easy management for school staff
 - 📢 **Notices, Teachers & Gallery** — announcements, teacher profiles and photo gallery
 - 📱 **Mobile Responsive** — works beautifully on phones, tablets and desktops
-
----
-
-## 📱 Android Apps
-
-Android app projects are coming soon:
-
-- 🚧 **App Project 1** — in development
-- 🚧 **App Project 2** — planned
-- 🚧 **App Project 3** — planned
